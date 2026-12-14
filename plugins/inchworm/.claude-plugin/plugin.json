@@ -1,0 +1,8 @@
+{
+  "name": "inchworm",
+  "version": "0.1.0",
+  "description": "The inchworm: tends the knobs Saprel hands over, sized from your own runs; its code rides in saprel",
+  "dependencies": [
+    "saprel"
+  ]
+}

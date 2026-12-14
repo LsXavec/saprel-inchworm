@@ -1,0 +1,6 @@
+{
+  "name": "saprel",
+  "version": "0.1.0",
+  "description": "Saprel the caterpillar: finds code rot from your sessions and fixes it in his own worktree",
+  "types": "./types/index.d.ts"
+}

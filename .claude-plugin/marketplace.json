@@ -1,0 +1,18 @@
+{
+  "name": "saprel-inchworm",
+  "owner": {
+    "name": "LsXavec"
+  },
+  "plugins": [
+    {
+      "name": "saprel",
+      "source": "./plugins/saprel",
+      "description": "Saprel the caterpillar: eats the code rot your sessions leave behind, in his own worktree, landing only what your tests pass"
+    },
+    {
+      "name": "inchworm",
+      "source": "./plugins/inchworm",
+      "description": "The inchworm: measures Saprel's knobs from your own runs and sizes them; needs saprel"
+    }
+  ]
+}
